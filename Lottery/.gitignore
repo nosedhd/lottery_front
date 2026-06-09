@@ -1,0 +1,9 @@
+node_modules
+.dist
+.vscode/.ropeproject
+.vscode/tasks.json
+.env
+.env.local
+.DS_Store
+coverage
+vite.svg
